@@ -18,7 +18,7 @@ jobs:
     - name: Build with Maven
       run: mvn -B package --file pom.xml
     - name: Deploy war to tomcat
-      run: curl -v -u admin:admin -T  /home/runner/work/ecomm-project/ecomm-project/target/Ecomm.war  'http://13.203.224.186:8080/manager/text/deploy?path=Ecomm
+      run: curl -v -u admin:admin -T  /home/runner/work/ecomm-project/ecomm-project/target/Ecomm.war  'http://13.203.224.186:8080/manager/text/deploy?path=Ecomm'
 
 
   
