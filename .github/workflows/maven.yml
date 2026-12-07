@@ -22,7 +22,7 @@ jobs:
         TOMCAT_USER:  ${{secrets.TOMCAT_USER}}
         TOMCAT_PASSWORD: ${{secrets.TOMCAT_PASSWORD}}
     - name: Deploy war to tomcat
-      run: curl -v -u "$TOMCAT_USER:TOMCAT_PASSWORD" -T  /home/runner/work/ecomm-project/ecomm-project/target/Ecomm.war  '$TOMCAT_URL/manager/text/deploy?path=%2FEcomm'
+      run: curl -v -u "$TOMCAT_USER:$TOMCAT_PASSWORD" -T  /home/runner/work/ecomm-project/ecomm-project/target/Ecomm.war  '$TOMCAT_URL/manager/text/deploy?path=%2FEcomm'
 
 
   
